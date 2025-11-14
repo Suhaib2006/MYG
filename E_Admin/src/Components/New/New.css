@@ -1,0 +1,15 @@
+
+.Add_New_Banner{
+    position: absolute;
+    right: 3vw;
+    top: 13vh;
+    height: 80px;
+    width: 80px;
+    border-radius: 10px;
+}
+
+.Add_New_Banner svg{
+    color: green;
+    height: 50px;
+    width: 50px;
+}

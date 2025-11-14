@@ -1,0 +1,14 @@
+.Category{
+    margin-left:30px;
+    margin-right: 30px;
+    
+}
+.Close_Box{
+    position: relative;
+}
+.Close_btn{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    color: red;
+}

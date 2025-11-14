@@ -1,0 +1,52 @@
+.TopBanner .ImageBox{
+    border-radius: 15px;
+    width: 350px;
+    height: 200px;
+    border: 2px solid rgba(109, 103, 103, 0.514);
+        
+}
+.TopBanner .ImageBox img{
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+}
+.selection_box{
+    height: 50px;
+    border-radius: 10px;
+    
+}
+
+
+/*Display banner Images*/
+
+.DisplayBanner p{
+    color: black;
+    font-weight: 700;
+}
+.DisplayBanner img{
+    height: 200px;
+    width: 100%;
+    border-radius: 10px;
+}
+.DisplayBanne_scroll{
+    height: 90vh;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    padding-bottom: 20px;
+}
+.btn_box button{
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius: 10px;
+    height: 30px;
+    color: white;
+    border: none;
+}
+.btn_box .Update{
+    background-color: rgb(240, 167, 32);
+}
+
+.btn_box .Remove{
+    background-color: rgb(156, 16, 16);
+}

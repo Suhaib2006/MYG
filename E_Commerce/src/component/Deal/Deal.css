@@ -1,0 +1,9 @@
+.Deal{
+    margin-left:35px;
+    margin-right: 35px;
+}
+ .Deal_img img{
+    height: 100%;
+    width: 100%;
+    border-radius: 18px;
+}

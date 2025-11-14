@@ -1,0 +1,17 @@
+.NavBar{
+    margin-left: 30px;
+    margin-right: 30px;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid gray;
+}
+.NavBar_Logo{
+    height: 60%;
+    width: 150px;
+}
+.NavBar_Logo img{
+    height: 100%;
+    width: 100%;
+}

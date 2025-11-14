@@ -1,0 +1,12 @@
+.ScrollRow{
+    margin-left:35px;
+    margin-right: 35px;
+}
+.ScrollItem{
+    display: flex;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    gap: 10px;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}

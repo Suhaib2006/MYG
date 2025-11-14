@@ -1,0 +1,19 @@
+.Empty {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.Empty_Box {
+    margin-top: 10vh;
+    height: 60vh;
+    background-color: rgba(128, 128, 128, 0.623);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+.Empty_Link{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

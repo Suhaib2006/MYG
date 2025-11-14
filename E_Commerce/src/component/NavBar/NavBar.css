@@ -1,0 +1,134 @@
+.NavBar {
+    height: 12vh;
+    margin-left: 30px;
+    margin-right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.NavBar_Logo {
+    height: 40px;
+    display: flex;
+}
+
+.NavBar_Logo img {
+    height: 100%;
+    width: 100%;
+
+}
+
+.NavBar_Logo svg {
+    color: rgb(0, 89, 255);
+}
+
+.NavBar_Icons {
+    display: flex;
+    gap: 15px;
+}
+
+.Icon_Box {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border-radius: 7px;
+    border: 1px solid rgba(156, 160, 168, 0.445);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 89, 255);
+    transition: 0.4s;
+}
+
+.NavBar_Search {
+    width: 60%;
+    height: 50px;
+    border: 1px solid rgba(156, 160, 168, 0.445);
+    border-radius: 7px;
+    transition: 0.4s;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.NavBar_Search svg {
+    color: rgb(0, 89, 255);
+}
+
+.NavBar_Search input {
+    height: 70%;
+    width: 100%;
+    border: none;
+    font-size: 20px;
+    padding-left: 5px;
+    border-left: 1px solid rgba(156, 160, 168, 0.445);
+    ;
+}
+
+.NavBar_Search input:focus {
+    outline: none;
+}
+
+.Icon_Box:hover,
+.NavBar_Search:hover {
+    border: 1px solid rgb(0, 89, 255);
+    transition: 0.4s;
+}
+
+.Profile_Div {
+    width: 250px;
+    position: absolute;
+    margin-top: 10px;
+    border-radius: 6px;
+    top: 100%;
+    right: 0;
+    background-color: white;
+    padding: 20px;
+    z-index: 999;
+}
+
+.Profile_Div .Items {
+    padding-left: 10px;
+    margin-top: 5px;
+    height: 40px;
+    display: flex;
+    border-radius: 5px;
+    transition: 0.4s;
+    gap: 15px;
+    align-items: center;
+}
+.Profile_Div .Items:hover .Profile_Div .Items p{
+    color: rgb(0, 89, 255);
+}
+.Profile_Div .Items:hover{
+    transition: 0.4s;
+    background-color: rgba(0, 89, 255, 0.185);
+}
+.Profile_Div .Items p {
+    color: black;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.OrderId input {
+    width: 100%;
+    height: 35px;
+    border-radius: 5px;
+    padding-left: 5px;
+    border: 1px solid gainsboro;
+}
+
+.OrderId input:hover,
+.OrderId input:focus {
+    outline: none;
+    border: 1.5px solid rgb(0, 89, 255);
+}
+
+.Profile_Div .btn {
+    width: 100%;
+    border: 1px solid gainsboro;
+}

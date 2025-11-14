@@ -1,0 +1,31 @@
+.TopBanner{
+    max-height: 88vh;
+    margin-left:35px;
+    margin-right: 35px;
+}
+.TopBanner_img{
+    height: 80vh;
+    border-radius: 10px;
+}
+.TopBanner_img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+.TopBanner_img img:hover{
+    transform: scale(1.01);
+    transition: 0.4s;
+}
+.TopBanner_Icon{
+    height: 5vh;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.dot{
+    width: 10px;
+    height: 10px;
+    border-radius: 50px;
+}

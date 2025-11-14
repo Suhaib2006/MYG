@@ -1,0 +1,51 @@
+
+.CartItem .Image{
+    height: 250px;
+}
+
+.CartItem .Image img{
+    background-color: rgba(149, 153, 156, 0.377);
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.Product_name{
+    white-space: nowrap;       /* Keep text on one line */
+  overflow: hidden;          /* Hide overflowing text */
+  text-overflow: ellipsis;  
+}
+.Code{
+    color: black;
+    font-weight: 500;
+}
+.Cart_Rate{
+    color: rgb(0, 89, 255);
+    font-weight: 700;
+}
+
+.Cart_Rate label{
+    font-size: 15px;
+    color: black;
+}
+.cart_item_amount{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.cart_item_amount div .Counter_box{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.Counter_box .add, .Counter_box .less , .Counter_box .counter{
+    min-width: 35px;
+    min-height: 35px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    border: 1px solid gray;
+    font-weight: 300;
+}

@@ -1,0 +1,67 @@
+.Auth{
+    height: 100vh;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.425);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+    left: 0;
+
+}
+.Auth .Form{
+    width: 350px;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid gainsboro;
+    border-radius: 4px;
+}
+.Auth .Form .Head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.Phone_no{
+    margin-left: 0px;
+    margin-right: 0px;
+    border-radius: 7px;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    border: 1px solid black;
+}
+
+.Phone_no .d-flex{
+    justify-content: center;
+    gap: 10px;
+}
+.indian_flag{
+    width: 40px;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/b/bc/Flag_of_India.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 7px;
+}
+.input_phone_no input{
+    height: 100%;
+    border: none;
+}
+
+.input_phone_no input:focus{
+    outline: none;
+}
+.Otp_Dig{
+    height: 50PX;
+    border-radius: 8px;
+}
+.Otp_Dig input{
+    text-align: center;
+    font-size: 30px;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    border-radius: 5px;
+}

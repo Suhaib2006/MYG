@@ -1,0 +1,50 @@
+.Chart{
+    padding: 20px;
+}
+.Promo_Code{
+    height: 45px;
+    border-radius: 10px;
+    border: 1px solid rgba(128, 128, 128, 0.527);
+    display: flex;
+    align-items: center;
+}
+.Promo_Code input{
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+    width: 80%;
+}
+
+.Promo_Code input:focus{
+    outline: none;
+}
+.Promo_Code button{
+    width: 20%;
+    border: 1px solid rgba(128, 128, 128, 0.527);
+    height: 100%;
+    border-radius: 5px;
+}
+
+.Promo_Code input:focus .Promo_Code{
+    border: 2px solid rgb(0, 89, 255);;
+}
+.SpaceBox{
+    height: 30px;
+    border-bottom: 2px solid rgba(151, 141, 141, 0.336);
+}
+.Rowitem{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.Clear_btn{
+    border: 1px solid rgba(128, 128, 128, 0.527);
+    text-align: center;
+}
+.Clear_btn:hover{
+    border: 1px solid rgba(255, 19, 19, 0.808);
+    color: rgba(255, 19, 19, 0.808);
+}
+.Chart button{
+    border-radius: 10px;
+}
